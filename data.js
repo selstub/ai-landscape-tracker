@@ -4,7 +4,7 @@
 // ============================================================
 
 // Last auto-updated by GitHub Actions (ISO timestamp, null = never)
-const LAST_AUTO_UPDATED = "2026-11-29T14:52:38.571Z";
+const LAST_AUTO_UPDATED = "2026-11-30T18:00:45.730Z";
 
 // Helper: local logo path from slug
 function getLogoUrl(slug) {
